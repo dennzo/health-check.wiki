@@ -23,7 +23,7 @@ $healthCheckRequest = new Dennzo\Monitoring\Model\HealthCheckRequest();
 $healthCheckRequest
     ->setEnvironment($kernel->getEnvironment());
 
-MonitoringTools::provideHealthCheckAsObject($healthCheckRequest);
+MonitoringTools::provideHealthCheckAsJson($healthCheckRequest);
 ```
 
 ## Using a custom environment variable
@@ -39,5 +39,5 @@ $healthCheckRequest = new Dennzo\Monitoring\Model\HealthCheckRequest();
 $healthCheckRequest
    ->setEnvironmentVariableName('FOO');
 
-MonitoringTools::provideHealthCheckAsObject($healthCheckRequest);
+MonitoringTools::provideHealthCheckAsJson($healthCheckRequest);
 ```
