@@ -1,3 +1,14 @@
+## 
+
+You can either return an object or json string.    
+```php
+// JSON String
+MonitoringTools::provideHealthCheckAsJson();
+
+// Object
+MonitoringTools::provideHealthCheckAsObject();
+```
+
 ## Automatic Detection of the applications environment
 
 With the following line you can let the monitoring tools automatically scan the environment.
